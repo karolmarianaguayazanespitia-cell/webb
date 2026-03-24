@@ -1,0 +1,42 @@
+h1{
+    color:rgb(238, 139, 238);
+    font-family:Georgia;
+    font-style:italic;
+    font-weight: 900;
+}
+h2{
+    color:blueviolet;
+    font-family:'Franklin Gothic Medium';
+    font-style: initial;
+    font-weight: 600;
+}
+h3{
+    color:rgb(247, 0, 222);
+    font-family:Verdana;
+    font-style: oblique;
+    font-weight: 400;
+}
+h4{
+    color:rgb(210, 0, 247);
+    font-family:'Courier New';
+    font-style:inherit;
+    font-weight: 400;
+}
+body{
+    background-color: rgb(248, 142, 142);
+    background-image: linear-gradient(pink,purple,white);
+    background-image: url(fondo.avif);
+    background-size: 80%;
+}
+p{
+    font-family: 'Franklin Gothic Medium';
+    color:rgb(122, 35, 35);
+    font-style:unset;
+}
+div{
+    border: 15px solid black
+    padding: 50px;
+    width: 300px;
+    margin: 100px;
+    background-color: pink;
+}
